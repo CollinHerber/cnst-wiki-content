@@ -2,13 +2,13 @@
 title: Player Houses
 description: [WIP] A list of all the player houses in the collection.
 published: true
-date: 2026-11-21T19:29:48.316Z
+date: 2026-11-21T19:30:33.984Z
 tags: houses
 editor: markdown
 dateCreated: 2025-12-20T03:45:56.467Z
 ---
 
-###### \[WIP\] Devil, you are a skank.
+###### \[WIP\]
 
 # VANILLA HOUSES - NO DLC'S
 
