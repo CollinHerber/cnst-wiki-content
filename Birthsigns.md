@@ -2,7 +2,7 @@
 title: birthsigns
 description: Learn more about the Birthsigns available in the Constellations Collections
 published: true
-date: 2026-11-30T00:38:31.661Z
+date: 2026-11-30T00:38:49.016Z
 tags: birthsign
 editor: markdown
 dateCreated: 2025-04-29T22:22:34.196Z
